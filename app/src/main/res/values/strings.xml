@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">EXAM-2</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password (min 6 chars)</string>
+    <string name="login_button">Login</string>
+    <string name="exit_toast">Press back again to exit</string>
+    <string name="set_mode">Set Mode</string>
+    <string name="mode_light">Light</string>
+    <string name="mode_night">Night</string>
+    <string name="mode_system">System</string>
+    <string name="tab_first">First</string>
+    <string name="tab_second">Second</string>
+    <string name="tab_third">Third</string>
+    <string name="first_tab_content">First Tab Content</string>
+    <string name="second_tab_content">Second Tab Content</string>
+    <string name="third_tab_content">Third Tab Content</string>
+</resources>
